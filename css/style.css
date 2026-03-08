@@ -1,0 +1,197 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+   
+      font-family: "Montserrat", sans-serif;
+      
+      font-weight: 400;
+      font-style: normal;
+}
+.section-title h3{
+    font-weight: bolder;
+    margin-bottom: 0;
+    text-align: center;
+
+}
+.hr-style{
+    border: 5px dotted white;
+    border-bottom: none;
+    width: 100px;
+   margin: 0 auto;
+    
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Roboto", sans-serif;
+}
+/* header start */
+
+header{
+    background-image: url(".images/learn.jpg");
+}
+.navbar{
+    padding: 1% 10%;
+    background-color: rgba(0,0,0,0.3);
+}
+.navbar-icon{
+    background-color: white;
+}
+.navbar-brand img{
+    width: 60px;
+    height: auto;
+}
+.nav-link{
+    color: white;
+    margin: 5px;
+    border-radius: 5%;
+    transition: .4s;
+}
+.nav-link:hover{
+    background: #2980b9;
+   color: white;
+    transform: scale(1.1);
+
+}
+/* header start */
+/* banner-container start */
+
+
+.banner-container{
+    height: 100vh;
+}
+.banner-container h1{
+    font-size: 3.5rem;
+    padding: 10px 20px;
+    background-color: rgba(7, 101, 189, 0.8);
+       font-family: "Handlee", cursive;
+       border-radius: 5px;
+
+}
+/* banner-container end */
+/* features start */
+
+#features{
+    padding: 4% 10%;
+    background: #e8ded2;
+}
+.features-col{
+    border: 1px solid #ff02c0;
+    border-radius: 5px;
+    padding: 20px 15px;
+    margin: 10px 0;
+    transition: .4s;
+}
+
+
+.features-col:hover{
+   transform: scale(1.1);
+   box-shadow: 2px 6px 5px black ;
+}
+.icon-style{
+    background-color: #bb0aac;
+    color: white;
+    padding: 7px;
+    margin: 5px 0;
+}
+
+
+/* features end */
+/* about-me-part-start */
+#about-me{
+    padding: 4% 10%;
+     background: #e8ded2;
+}
+#about-me p{
+    font-size: .9rem;
+    font-weight: black;
+    margin-bottom: 0;
+}
+/* about-me-part-stendart */
+/* achive-desc start */
+
+.achive-desc span{
+    font-weight: 700 !important;
+}
+.star i{
+    width: 20px;
+    text-align: center;
+    
+
+}
+
+/* achive-desc end */
+/* tutorials part start  */
+#tutorials{
+    padding: 4% 10%;
+    background: #a1ced1;
+}
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 2px 6px 5px black;
+}
+
+.card{
+    transition: .4s;
+    border: 1px solid rgb(235, 110, 27);
+    
+}
+
+
+/* tutorials part end  */
+
+/* feedback start */
+#feedback{
+    padding: 5%;
+    background: #5eaaa8;
+    
+}
+.feedback-img{
+    width: 120px;
+    height: auto;
+    margin-bottom: 5px;
+}
+.carousel-item{
+    text-align: center;
+    padding: 7% 15%;
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+
+/* feedback end */
+/* contact start */
+#contact{
+        padding: 2% 10%;
+    background: #5eaaa8;
+}
+.form-group label{
+    font-weight: bold;
+}
+
+/* contact end */
+/* footer start */
+footer{
+    padding: 1% 10%;
+    background: #056676;
+}
+footer a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+footer a:hover{
+    color: black;
+    margin: 0 10px;
+    
+}
+/* footer end */
+@media(max-width:768px){
+    .nav-link{
+        background:rgba(0,0,0,0.7);
+    }
+    .banner-container h1{
+    font-size: 2.5rem;
+   
+
+}
+}
